@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func main() {
-	var age  = 12
+	var age = 12
 	fmt.Printf("%T\n", age)
 
 	var age2 uint8 = 28

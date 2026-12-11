@@ -2,11 +2,13 @@ package main
 
 import (
 	"fmt"
+
 	"github.com/staick/go-journey/journey_02/version"
 )
 
 // 全局变量只能使用var关键字定义
 var weight = 70
+
 // weight := 70  不能使用短声明
 
 func main() {
@@ -42,7 +44,7 @@ func main() {
 	fmt.Println(c, d)
 
 	// 常量，需要声明并赋值. 赋值之后不能修改
-	const VERSION string = "1.0.0" 
+	const VERSION string = "1.0.0"
 
 	// 跨包访问的变量，首字母要大写
 	fmt.Println(version.Version)

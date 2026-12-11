@@ -14,7 +14,7 @@ func main() {
 
 	// 数组长度
 	fmt.Println(len(nameList))
-	fmt.Println(nameList[len(nameList) - 1]) // 由于没有负向索引，可以这样来实现
+	fmt.Println(nameList[len(nameList)-1]) // 由于没有负向索引，可以这样来实现
 
 	// 改变数组元素
 	nameList[0] = "赵六"
